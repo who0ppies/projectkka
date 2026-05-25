@@ -14,7 +14,7 @@ sistem login dan register menggunakan Python Fundamental.
 - python
 
 ## Cara Menjalankan
-ketik python project.py
+ketik python project.py di terminal
 tekan enter untuk menjalankan program
 pilih menu register atau login
 program akan terus berjalan sampai memilih menu keluar
